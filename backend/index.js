@@ -15,7 +15,7 @@ app.use('/api/dashboard', dashboardRoutes);
 app.use('/api/assignments', assignmentRoutes);
 
 // MongoDB connection
-mongoose.connect('mongodb+srv://asifasyed747_db_user:3PL1XQlsnA1E7h7S@cluster0.xaaqusm.mongodb.net/?appName=Cluster0/militaryDB')
+mongoose.connect(process.env.MONGO_URI)
 .then(() => console.log("MongoDB Connected"))
 .catch(err => console.log(err));
 
