@@ -9,7 +9,7 @@ function Assignments() {
     const [base, setBase] = useState('');
 
     const handleSubmit = async () => {
-        const res = await axios.post('http://localhost:5000/api/assignments', {
+        const res = await axios.post('https://military-backend-asifa.onrender.com/api/assignments', {
             assetName,
             assignedTo,
             quantity,

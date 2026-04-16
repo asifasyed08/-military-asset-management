@@ -10,7 +10,7 @@ function Purchases() {
     const handleSubmit = async () => {
     try {
         const response = await axios.post(
-            'http://localhost:5000/api/purchases',
+            'https://military-backend-asifa.onrender.com/api/purchases',
             {
                 assetName,
                 quantity,

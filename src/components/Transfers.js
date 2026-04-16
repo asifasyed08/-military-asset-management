@@ -9,7 +9,7 @@ function Transfers() {
     const [toBase, setToBase] = useState('');
 
     const handleSubmit = async () => {
-        const res = await axios.post('http://localhost:5000/api/transfers', {
+        const res = await axios.post('https://military-backend-asifa.onrender.com/api/transfers', {
             assetName,
             quantity,
             fromBase,

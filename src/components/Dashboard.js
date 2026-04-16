@@ -6,7 +6,7 @@ function Dashboard() {
     const [data, setData] = useState({});
 
     useEffect(() => {
-        axios.get('http://localhost:5000/api/dashboard')
+        axios.get('https://military-backend.onrender.com/api/dashboard')
             .then(res => setData(res.data));
     }, []);
 
